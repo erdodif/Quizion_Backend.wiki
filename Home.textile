@@ -1,0 +1,31 @@
+*Quizion API*
+Here you can learn about Quizion's http call structure, end-points and responses.
+
+***
+
+bq. This page is empty now, might be done in the near future.
+    Stay focused!
+ 
+*GET call example:*
+@quizion.hu/api/quizes@
+Response:
+<pre><code>[
+  {
+    "id": 1,
+    "header": "Első kvíz",
+    "description": "Első kvíz leírás",
+    "active": 1
+  },
+  {
+    "id": 2,
+    "header": "Második kvíz",
+    "description": "Második kvíz leírás",
+    "active": 1
+  },
+  {
+    "id": 3,
+    "header": "Harmadik kvíz",
+    "description": "Harmadik kvíz leírás",
+    "active": 1
+  }
+]</code></pre>
