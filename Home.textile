@@ -7,7 +7,7 @@ bq. This page is empty now, might be done in the near future.
     Stay focused!
  
 *GET call example:*
-@quizion.hu/api/quizes@
+@quizion.hu/api/quizzes@
 Response:
 <pre><code>[
   {
